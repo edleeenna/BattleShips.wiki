@@ -35,3 +35,16 @@ At the start of their turn, the player selects a grid coordinate from the top bo
 
 
 ## Assets
+**Sprites:**
+Counters Sprites: Red and White
+BattleShip Sprites: Aircraft Carriers, Battleships, Submarines, Destroyers, Patrol Boats.
+GUI Textures: Ocean Texture, Grid texture, Hit Marker, Miss Marker, Radar Texture.
+Menu Textures: Background Image, Font
+Effect Sprites: Explosions (Ship, Water)
+
+**Audio Files:**
+Shots Fired Sound effect
+Hit Sound effect
+Sink Sound effect
+Victory Sound Effect
+Defeat Sound Effect
