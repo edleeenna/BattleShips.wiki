@@ -3,7 +3,8 @@
 ## Team and Title Details
 **Game Title: Battleships**
 
-**Contributors: **
+**Contributors:**
+
 * Kevin Mallinson
 * Stuart Grant
 * Elena Deen
