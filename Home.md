@@ -6,7 +6,7 @@
 **Contributors:**
 
 * Kevin Mallinson
-* Stuart Grant
+* Stewart Grant
 * Elena Deen
 * Xander Boyle
 
@@ -28,7 +28,7 @@ There exists a button on the side of each compartment that will play the classic
 The user interface is two 10x10 grids. One is for the player to place his/her ships and the other to keep track of enemy ships. The player is able to interact with their grid by placing their ships randomly across the grid. If their ship is hit they will have to place a cross in the correct square in the grid where they were hit. To keep track of enemy ships the player will either have to place something to signify a hit or miss in their tracking grid in the correct square.  
 
 ## Game Play 
-In Battleships, the objective is to destroy the other players ships before the other player does so. The game is turn-based meaning that each player takes turns to destroy each other’s ships.
+In Battleships, the objective is to destroy the other players ships before the other player does the same. The game is turn-based meaning that each player takes turns to destroy each other’s ships.
 Gameplay for battleships takes place on 2 10x10 boards which represent where each players ship is positioned. The boards are both labelled from 1 to 10 and A to J on each axis accordingly to allow players to call out grid spaces easily. Before the game begins, the players secretly place each Ship they own randomly around the bottom board. Once each player has placed their ships, the game begins.
 Battleships has 5 ships that each player has place. These ships and their hit points / Space requirements are listed below.
 
