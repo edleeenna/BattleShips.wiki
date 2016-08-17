@@ -2,6 +2,7 @@
 
 ## Team and Title Details
 **Game Title: Battleships**
+
 **Contributors: **
 * Kevin Mallinson
 * Stuart Grant
