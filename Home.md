@@ -1,6 +1,12 @@
 # Welcome to the BattleShips wiki!
 
 ## Team and Title Details
+**Game Title: Battleships**
+**Contributors: **
+* Kevin Mallinson
+*Stuart Grant
+*Elena Deen
+*Xander Boyle
 
 ## Overview of the gameplay.
 Battleships is a classic guessing game designed for two players. Each player is locked in a head on conflict with the enemy, and the objective is to destroy the enemies forces before he can destroy yours. The victor will reign supreme and thus be able to continue his journey in the sea.
