@@ -17,12 +17,16 @@ In Battleships, the objective is to destroy the other players ships before the o
 Gameplay for battleships takes place on 2 10x10 boards which represent where each players ship is positioned. The boards are both labelled from 1 to 10 and A to J ono each axis accordingly to allow players to call out grid spaces easily. Before the game begins, the players secretly place each Ship they own randomly around the bottom board. Once each player has placed their ships, the game begins.
 Battleships has 5 ships that each player has place. These ships and their hit points / Space requirements are listed below.
 
-Ship Type	Size on Board & Hit Points
-Aircraft Carrier	5
-Battleship	        4
-Submarine	        3
-Destroyer	        3
-Patrol Boat	        2
+Ship Type & Size on Board & Hit Points
+* Aircraft Carrier	5 HP
+
+* Battleship	        4 HP
+
+* Submarine	        3 HP
+
+* Destroyer	        3 HP
+
+* Patrol Boat	        2 HP
 
 
 These ships take up a number of space on the board which also represent their health. When a ship has taken enough damage, the ship is removed from play. The ships health is represented by counters that are placed on the ships when hit by the opposing player. When a ship has been hit enough times, that ship is removed from play and that attacking player is one step closer to victory.
