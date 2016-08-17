@@ -14,8 +14,9 @@ The user interface is two 10x10 grids. One is for the player to place his/her sh
 
 ## Game Play 
 In Battleships, the objective is to destroy the other players ships before the other player does so. The game is turn-based meaning that each player takes turns to destroy each other’s ships.
-Gameplay for battleships takes place on 2 10x10 boards which represent where each players ship is positioned. The boards are both labelled from 1 to 10 and A to J ono each axis accordingly to allow players to call out grid spaces easily. Before the game begins, the players secretly place each Ship they own randomly around the bottom board. Once each player has placed their ships, the game begins.
+Gameplay for battleships takes place on 2 10x10 boards which represent where each players ship is positioned. The boards are both labelled from 1 to 10 and A to J on each axis accordingly to allow players to call out grid spaces easily. Before the game begins, the players secretly place each Ship they own randomly around the bottom board. Once each player has placed their ships, the game begins.
 Battleships has 5 ships that each player has place. These ships and their hit points / Space requirements are listed below.
+
 
 Ship Type & Size on Board & Hit Points
 * Aircraft Carrier	5 HP
@@ -30,6 +31,7 @@ Ship Type & Size on Board & Hit Points
 
 
 These ships take up a number of space on the board which also represent their health. When a ship has taken enough damage, the ship is removed from play. The ships health is represented by counters that are placed on the ships when hit by the opposing player. When a ship has been hit enough times, that ship is removed from play and that attacking player is one step closer to victory.
-At the start of their turn, the player calls out a grid coordinate that they think the enemy placed a ship on. After calling out the coordinate, the other player has to respond accordingly one of their ships was hit or the shot missed. If one of the ships was hit, the player who took the hit has to place a counter on the ship to represent how much damage it has taken. After the other player has responded accordingly, the first player places either a white or red counter on the grid space they call out on the top board to represent the result and their turn ends Player 2 has their turn where they repeat the same routine as player 1 and the game from that point on continues until all boats on one side are destroyed.
+At the start of their turn, the player selects a grid coordinate from the top board that they think the enemy placed a ship on. After selecting the grid coordinate, the responds accordingly if a ship was hit or if the player missed. If one of the ships was hit, the ship that took the hit has a counter place on it to represent how much damage it has taken. After Player 1 has made their move, a counter is placed on the grid space they chose and their turn ends. Player 2 has their turn where they repeat the same routine as player 1 and the game from that point on continues until all boats on one side are destroyed.
+
 
 ## Assets
