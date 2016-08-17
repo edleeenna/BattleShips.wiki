@@ -3,6 +3,13 @@
 ## Team and Title Details
 
 ## Overview of the gameplay.
+Battleships is a classic guessing game designed for two players. Each player is locked in a head on conflict with the enemy, and the objective is to destroy the enemies forces before he can destroy yours. The victor will reign supreme and thus be able to continue his journey in the sea.
+
+This game is a physical game, therefore the platform is known as a board game. The game has two seperable, foldable compartments that each contain a map with a 2D XY grid. One on the top is for planning your moves to the enemy, and the bottom is your own positions in the sea.
+
+The visual aspect is 2D, however there is a 3D component which is your own physical ships placed on your game board.
+
+There exists a button on the side of each compartment that will play the classic Battleship theme music.
 
 ## Game Screens and flow
 
