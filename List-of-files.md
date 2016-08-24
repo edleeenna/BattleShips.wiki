@@ -57,3 +57,6 @@ The result of an attack
 
 ## SeaGrid.vb
 The SeaGrid is the grid upon which the ships are deployed.
+
+## Deploy.jpg
+![deploy](battleships/resources/images/deploy.jpg)
