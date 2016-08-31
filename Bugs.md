@@ -12,3 +12,5 @@
 
 - difficulty can't be change
 
+- displays erroneous messages 
+
