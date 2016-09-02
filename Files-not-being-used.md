@@ -6,3 +6,8 @@ This page lists all the files from the BattleShips game that are not currently b
 - FileDialog_Inactive.png
 - FileDialog_Scroll.png
 - FileDialog_ScrollSmall.png
+- SwinGameStart.wav
+- SwinGameAni.png
+- fdFile.png
+- fdFolder.png
+- maven_pro_regular.ttf
