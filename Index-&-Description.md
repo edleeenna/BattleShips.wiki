@@ -1,16 +1,16 @@
 # Index of Top Level Pages
 
-* Home
+1. Home
     * The overview of the project.
-* Bugs
+2. Bugs
     * ...
-* Coding Standards
+3. Coding Standards
     * ...
-* Extensions
+4. Extensions
     * A page describing any possible future additions to the program.
-* Files not being used
+5. Files not being used
     * ...
-* List of files
+6. List of files
     * ...
-* Tools used for converting
+7. Tools used for converting
     * ...
