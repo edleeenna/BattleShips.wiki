@@ -101,57 +101,96 @@ Opens the window, opens the resources and includes all the logic of the game
 ## Deploy.jpg
 Image of black grid and ships to the side ready to be deployed
 
-
-## arial.ttf ?
-
-## cour.ttf: 
+##arial.ttf: 
+Used for the End of Game Prompts. Also used on the Splash screen regarding the resources been loaded.
+##cour.ttf:
 Used for the Highscore table and ingame message.
-## maven_pro_regular.ttf ?
+##ffaccess.ttf: 
+Used for the Menu Font.
+##maven_pro_regular.ttf: 
+Unused.
 
-
-## deploy_button_hl.png: 
+##deploy_button_hl.png: 
 This Image is used to highlight which ship is selected when placing the ships on the grid.
-## deploy_dir_button_horiz.png: 
+##deploy_dir_button_horiz.png: 
 When selected, ships will be placed horizontally on the grid.
-## deploy_dir_button_vert.png: 
+##deploy_dir_button_vert.png: 
 When selected, ships will be placed vertically on the grid.
-deploy_play_button.png: When pressed, the game will start.
-deploy_randomize_button.png: When selected, all ships on the grid will be placed randomly.
-discover.jpg: Used as the playing field/grid for the game. 
-explosion.png: Unused at the moment. Will be used to represent ships being destroyed.
-fdFile.png: Currently Unused.
-fdFolder.png
-FileDialog_Active.png
-FileDialog_Background.png
-FileDialog_Inactive.png
-FileDialog_Scroll.png
-FileDialog_ScrollSmall.png
-loader_empty.png
-loader_full.png
-main_page.jpg
-ship_deploy_horiz_1.png
-ship_deploy_horiz_2.png
-ship_deploy_horiz_3.png
-ship_deploy_horiz_4.png
-ship_deploy_horiz_5.png
-ship_deploy_vert_1.png
-ship_deploy_vert_2.png
-ship_deploy_vert_3.png
-ship_deploy_vert_4.png
-ship_deploy_vert_5.png
-splash.png
-SplashBack.png
-Swinburne.jpg
-SwinGameAni.jpg
-SwinGameAni.png
-error.wav
-hit.wav
-horrordrone.mp3
-lose.wav
-sink.wav
-SwinGameStart.ogg
-SwinGameStart.wav
-watershot.wav
-winner.wav
+##deploy_play_button.png: 
+When pressed, the game will start.
+##deploy_randomize_button.png: 
+When selected, all ships on the grid will be placed randomly.
+##discover.jpg: 
+Used as the playing field/grid for the game. 
+##explosion.png: 
+Unused at the moment. Will be used to represent ships being destroyed.
+##fdFile.png: 
+Currently Unused.
+##fdFolder.png: 
+Currently Unused
+##FileDialog_Active.png: 
+Currently Unused.
+##FileDialog_Background.png: 
+Currently Unused.
+##FileDialog_Inactive.png: 
+Currently Unused.
+##FileDialog_Scroll.png: 
+Currently Unused.
+##FileDialog_ScrollSmall.png: 
+Currently Unused.
+##loader_empty.png: 
+Used on the SwinGame Splash screen. Appears when resources are being loaded.
+##loader_full.png: 
+Used on the SwinGame Splash screen. Appears when resources are being loaded.
+##main_page.jpg: 
+Main Menu, First screen to be seen after the splash screen.
+##ship_deploy_horiz_1.png: 
+Horizontal version of the Tug Boat sprite
+##ship_deploy_horiz_2.png: 
+Horizontal version of the Submarine Sprite
+##ship_deploy_horiz_3.png: 
+Horizontal version of the Destroyer Sprite
+##ship_deploy_horiz_4.png: 
+Horizontal version of the Battleship Sprite
+##ship_deploy_horiz_5.png: 
+Horizontal version of the Aircraft Carrier sprite
+##ship_deploy_vert_1.png: 
+Vertical version of the Tug Boat sprite
+##ship_deploy_vert_2.png: 
+Vertical version of the Submarine Sprite
+##ship_deploy_vert_3.png: 
+Vertical version of the Destroyer Sprite
+##ship_deploy_vert_4.png: 
+Vertical version of the Battleship Sprite
+##ship_deploy_vert_5.png: 
+Vertical version of the Aircraft Carrier sprite
 
+##splash.png: 
+Currently Unused. Should be used if the player misses a shot.
+##SplashBack.png: 
+Background for the SwinGame Splash screen.
+##Swinburne.jpg: 
+Swinburne University Logo
+##SwinGameAni.jpg: 
+Animation for the SwinGame Logo
+##SwinGameAni.png: 
+Currently Unused. Older Animation for the SwinGame Logo
 
+##error.wav: 
+Plays when the player makes an invalid selection / action.
+##hit.wav: 
+Plays when a battleship on either side is hit.
+##horrordrone.mp3: 
+Used for the background music of the game.
+##lose.wav: 
+Plays when the player loses the game.
+##sink.wav: 
+Plays whenever a battleship on either side sinks.
+##SwinGameStart.ogg: 
+Current SwinGame Intro audio.
+##SwinGameStart.wav: 
+Older SwinGame Splashscreen Audio. Unused.
+##watershot.wav: 
+Plays if either player hits nothing.
+##winner.wav: 
+Plays if the Player wins the game.
