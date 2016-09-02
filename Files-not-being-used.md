@@ -1,3 +1,6 @@
+This page lists all the files from the BattleShips game that are not currently being used
+
+
 - FileDialog_Active.png
 - FileDialog_Background.png
 - FileDialog_Inactive.png
