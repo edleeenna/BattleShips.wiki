@@ -14,3 +14,4 @@
 
 - displays erroneous messages 
 
+- crash after sinking a ship
