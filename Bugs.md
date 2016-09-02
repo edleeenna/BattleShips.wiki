@@ -10,7 +10,7 @@
 
 - You can shoot the same space again, it still iterates your shot count when it shouldn't
 
-- difficulty can't be change
+- difficulty can't be changed
 
 - displays erroneous messages 
 
