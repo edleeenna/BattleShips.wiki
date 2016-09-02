@@ -10,5 +10,8 @@
 
 # Checklist of any errors before and after converting
 
-No errors that are not identified in "Bugs" before.
-After converting, the game crashes due to a StackOverflow exception in the Location's != operator, after some time has elapsed during the gameplay.
+* Before:
+    * No errors that are not identified in "Bugs" before.
+
+* After:
+    * The game crashes due to a StackOverflow exception in the Location's != operator, after some time has elapsed during the gameplay.
