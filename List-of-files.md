@@ -58,6 +58,47 @@ The result of an attack
 ## SeaGrid.cs
 The SeaGrid is the grid upon which the ships are deployed.
 
+## GameResources.cs
+Loads all the games resources
+
+## GameState.cs
+The GameStates represent the state of the Battleships game play.
+This is used to control the actions and view displayed to
+the player.
+
+## HighScoreController.cs
+Controls displaying and collecting high score data.
+
+## MenuController.cs
+The menu controller handles the drawing and user interactions
+from the menus in the game. These include the main menu, game
+menu and the settings menu.
+
+## UtilityFunctions.cs
+This includes a number of utility methods for
+drawing and interacting with the Mouse.
+
+## DeploymentController.cs
+The DeploymentController controls the players actions
+ during the deployment phase.
+
+## DiscoveryController.cs
+The battle phase is handled by the DiscoveryController.
+
+## EndingGameController.cs
+The EndingGameController is responsible for managing the interactions at the end
+
+## GameController.cs
+The GameController is responsible for controlling the game,
+managing user input, and displaying the current state of the
+
+## GameLogic.cs
+Opens the window, opens the resources and includes all the logic of the game
+
+
+
+
 ## Deploy.jpg
 Image of black grid and ships to the side ready to be deployed
+
 
