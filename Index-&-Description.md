@@ -3,9 +3,9 @@
 1. Home
     * The overview of the project.
 2. Bugs
-    * ...
+    * This page list the functional issues that we have encountered, split up into current and fixed.
 3. Coding Standards
-    * ...
+    * This page lists the standards that we will be using when coding our project.
 4. Extensions
     * A page describing any possible future additions to the program.
 5. Files not being used
