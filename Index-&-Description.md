@@ -13,4 +13,4 @@
 6. List of files
     * Contains a list of all files that are in the program, this includes code and image files.
 7. Tools used for converting
-    * ...
+    * List of tools we could possibly use to convert code from vb to cs. Includes tool we did end up using
