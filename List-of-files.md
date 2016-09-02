@@ -102,3 +102,51 @@ Opens the window, opens the resources and includes all the logic of the game
 Image of black grid and ships to the side ready to be deployed
 
 
+arial.ttf ?
+cour.ttf: Used for the Highscore table and ingame message.
+ffaccess.ttf: Used for the Menu Font.
+maven_pro_regular.ttf ?
+
+deploy_button_hl.png: This Image is used to highlight which ship is selected when placing the ships on the grid.
+deploy_dir_button_horiz.png: When selected, ships will be placed horizontally on the grid.
+deploy_dir_button_vert.png: When selected, ships will be placed vertically on the grid.
+deploy_play_button.png: When pressed, the game will start.
+deploy_randomize_button.png: When selected, all ships on the grid will be placed randomly.
+discover.jpg: Used as the playing field/grid for the game. 
+explosion.png: Unused at the moment. Will be used to represent ships being destroyed.
+fdFile.png: Currently Unused.
+fdFolder.png
+FileDialog_Active.png
+FileDialog_Background.png
+FileDialog_Inactive.png
+FileDialog_Scroll.png
+FileDialog_ScrollSmall.png
+loader_empty.png
+loader_full.png
+main_page.jpg
+ship_deploy_horiz_1.png
+ship_deploy_horiz_2.png
+ship_deploy_horiz_3.png
+ship_deploy_horiz_4.png
+ship_deploy_horiz_5.png
+ship_deploy_vert_1.png
+ship_deploy_vert_2.png
+ship_deploy_vert_3.png
+ship_deploy_vert_4.png
+ship_deploy_vert_5.png
+splash.png
+SplashBack.png
+Swinburne.jpg
+SwinGameAni.jpg
+SwinGameAni.png
+error.wav
+hit.wav
+horrordrone.mp3
+lose.wav
+sink.wav
+SwinGameStart.ogg
+SwinGameStart.wav
+watershot.wav
+winner.wav
+
+
