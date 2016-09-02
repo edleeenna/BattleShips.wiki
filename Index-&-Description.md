@@ -5,7 +5,7 @@
 2. Bugs
     * This page list the functional issues that we have encountered, split up into current and fixed.
 3. Code Documentation XML
-    *XML documentation of the project
+    * XML documentation of the project
 5. Coding Standards
     * This page lists the standards that we will be using when coding our project.
 6. Extensions
