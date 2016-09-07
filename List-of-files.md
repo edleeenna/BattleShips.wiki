@@ -170,7 +170,7 @@ Currently Unused. Should be used if the player misses a shot.
 ##SplashBack.png: 
 Background for the SwinGame Splash screen.
 ##Swinburne.jpg: 
-Swinburne University Logo
+Unused Swinburne University Logo
 ##SwinGameAni.jpg: 
 Animation for the SwinGame Logo
 ##SwinGameAni.png: 
