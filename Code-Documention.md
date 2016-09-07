@@ -1,6 +1,9 @@
 # BattleShips
+
 * The DeploymentController controls the players actions during the deployment phase.
+
 ⋅⋅* Handles user input for the Deployment phase of the game.
+
 ..* Involves selecting the ships, deloying ships, changing the direction of the ships to add, randomising deployment, end then ending deployment
 ..* The user has clicked somewhere on the screen, check if its is a deployment and deploy the current ship if that is the case.
 ..* If the click is in the grid it deploys to the selected location with the indicated direction
