@@ -18,4 +18,5 @@
 * **The EndingGameController is responsible for managing the interactions at the end of a game.**
  * Draw the end of the game screen, shows the win/lose state
  * Handle the input during the end of the game. Any interaction will result in it reading in the highsSwinGame.
-* The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
+
+* **The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.**
