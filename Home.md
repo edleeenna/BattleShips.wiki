@@ -21,14 +21,15 @@ There exists a button on the side of each compartment that will play the classic
 
 ## Game Screens and flow
 
-![Game Screens and flow](http://i.imgur.com/84dgpOl.png)
+![Game Screens and flow](http://i.imgur.com/bmrBXwd.png)
 
 From the loading screen the flow goes to the Main Menu; 
 From the Main Menu it can go to the Options, the High Scores or the Game Setup screen;  
 From the Option Screen it can go back to the Main Menu;  
 From the High Scores Screen it can go back to the Main Menu;  
 From the Game Setup Screen it can go to the Game Play Screen;  
-From the Game Play Screen it can go to the Main Menu.  
+From the Game Play Screen it can go to the Enter High Score screen;  
+From the Enter High Score screen it can go to the Main Menu;  
 Pressing the Quit button closes the game.  
 
 ## User Interface
